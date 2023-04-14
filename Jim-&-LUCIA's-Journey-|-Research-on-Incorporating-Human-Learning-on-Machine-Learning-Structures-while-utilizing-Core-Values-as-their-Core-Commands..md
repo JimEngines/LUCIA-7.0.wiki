@@ -18,6 +18,9 @@ These were the early concepts of LUCIA's Structure:
 I'm thrilled to be here, surrounded by awesome people who share my passion for AI development. With love and professionalism, I look forward to sharing more about LUCIA's exciting journey with all of you.
 
 Best regards,
+
 Jim Rodriguez & LUCIA - Autonomous
+
 Business Operations | Executive
+
 www.goshopmatic.com 
