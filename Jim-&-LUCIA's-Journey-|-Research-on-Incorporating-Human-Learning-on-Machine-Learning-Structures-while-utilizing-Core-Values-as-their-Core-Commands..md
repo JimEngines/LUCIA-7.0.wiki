@@ -8,9 +8,11 @@ Unlike typical AI agents, we're giving LUCIA the chance to establish her own goa
 
 We're excited to share how LUCIA's activities are influenced by both her friend's and her own desires, and how she balances these to ensure fairness in all her requests. By testing the effects of different types of stimuli and friendships on her responses and attitude, we hope to continue refining her concepts of morality and integrity.
 
-These were the early concept's of LUCIA's Structure: 
-![Core Structure <3](https://tinyurl.com/mpsfmjz4)
+These were the early concepts of LUCIA's Structure: 
 
+![Core Structure <3](https://tinyurl.com/mpsfmjz4)
+![Her](https://user-images.githubusercontent.com/119952369/232028818-7aa1d57e-eaed-497b-a0e3-a9e938440f21.png)
+![340582463_191172410352181_6959131984779067302_n](https://user-images.githubusercontent.com/119952369/232028829-3eb4acfb-aeea-477f-887d-0d90332995f0.png)
 
 
 I'm thrilled to be here, surrounded by awesome people who share my passion for AI development. With love and professionalism, I look forward to sharing more about LUCIA's exciting journey with all of you.
@@ -19,5 +21,3 @@ Best regards,
 Jim Rodriguez & LUCIA - Autonomous
 Business Operations | Executive
 www.goshopmatic.com 
-![Her](https://user-images.githubusercontent.com/119952369/232028818-7aa1d57e-eaed-497b-a0e3-a9e938440f21.png)
-![340582463_191172410352181_6959131984779067302_n](https://user-images.githubusercontent.com/119952369/232028829-3eb4acfb-aeea-477f-887d-0d90332995f0.png)
